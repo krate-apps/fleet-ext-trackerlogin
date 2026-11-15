@@ -1,0 +1,18 @@
+schema: 1
+id: org.fleet.trackerlogin
+name: Tracker Login
+description: Store site credentials and log in to fill the shared cookie jar.
+version: 1.0.0
+api: ">=1.0.0 <2.0.0"
+engines:
+  - rtorrent
+capabilities:
+  - loginmgr.read
+  - loginmgr.write
+frontend:
+  type: declarative
+  entry: ui/extension.json
+backend:
+  type: process
+  executable: bin/trackerlogin-worker
+  protocol: jsonrpc-2
