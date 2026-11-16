@@ -12,16 +12,50 @@
 </p>
 
 <p align="center">
+  <a href="#configuration">Configuration</a> ·
   <a href="#install">Install</a> ·
   <a href="https://github.com/krate-apps/fleet">Fleet</a> ·
   <a href="https://github.com/krate-apps/fleet-official-bucket">Official bucket</a> ·
   <a href="https://github.com/krate-apps/fleet-official-bucket/blob/main/extensions.md">All extensions</a> ·
   <a href="https://github.com/krate-apps/fleet/blob/main/docs/developer/create-extension.md">Create an extension</a>
+
 </p>
 
 ---
 
 <p align="center"><code>org.fleet.trackerlogin</code> · official Fleet extension · SDK worker package</p>
+
+
+<!-- fleet-config:start -->
+## Configuration
+
+Turn this extension **on/off** with **Extensions → Activate / Deactivate**. There is no separate Enabled checkbox in settings; Apply only saves options. After a Fleet host upgrade, use **Reload workers** if RPC returns `extension worker not active`.
+
+### Parameters
+
+#### Accounts
+
+Adjust Accounts — essentials first, extras under More options.
+
+| Parameter | Type | Required | Notes |
+| --- | --- | --- | --- |
+| Accounts (`accountsText`) | textarea | yes | One per line: Name\|https://host\|user\|pass\|/login[\|k=v&k2=v2]\|on (warmup GET always on) |
+
+#### Run login now
+
+Adjust Run login now — essentials first, extras under More options.
+
+| Parameter | Type | Required | Notes |
+| --- | --- | --- | --- |
+| Account name (`name`) | text | yes | Placeholder: `account-name` |
+
+### Actions
+
+| Action | Notes |
+| --- | --- |
+| Clear all accounts | Destructive; Target: `global` |
+
+<!-- fleet-config:end -->
 
 ## Install
 
