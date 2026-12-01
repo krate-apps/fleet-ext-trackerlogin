@@ -1,17 +1,17 @@
 {
-  "schema": 1,
+  "schema": 2,
   "extensionId": "org.fleet.trackerlogin",
   "pages": [
     {
       "id": "accounts",
-      "title": "Tracker Login",
+      "title": "pages.accounts.title",
       "route": "/ext/org.fleet.trackerlogin/accounts"
     }
   ],
   "actions": [
     {
       "id": "clear-accounts",
-      "label": "Clear all accounts",
+      "label": "actions.clear-accounts.label",
       "target": "global",
       "danger": true
     }
@@ -19,41 +19,41 @@
   "panels": [
     {
       "id": "loginmgr-settings",
-      "title": "Tracker Login",
+      "title": "panels.loginmgr-settings.title",
       "placement": "settings"
     }
   ],
   "forms": [
     {
       "id": "loginmgr-accounts",
-      "title": "Accounts",
+      "title": "forms.loginmgr-accounts.title",
       "fields": [
         {
           "name": "accountsText",
-          "label": "Accounts",
+          "label": "forms.loginmgr-accounts.fields.accountsText.label",
           "kind": "textarea",
           "required": true,
-          "help": "One per line: Name|https://host|user|pass|/login[|k=v&k2=v2]|on (warmup GET always on)",
+          "help": "forms.loginmgr-accounts.fields.accountsText.help",
           "rows": 10
         }
       ],
       "loadMethod": "ext.trackerlogin.getAccounts",
       "submitMethod": "ext.trackerlogin.saveAccounts",
-      "description": "Adjust Accounts — essentials first, extras under More options."
+      "description": "forms.loginmgr-accounts.description"
     },
     {
       "id": "loginmgr-login",
-      "title": "Run login now",
+      "title": "forms.loginmgr-login.title",
       "fields": [
         {
           "name": "name",
-          "label": "Account name",
+          "label": "forms.loginmgr-login.fields.name.label",
           "kind": "text",
           "required": true,
-          "placeholder": "account-name"
+          "placeholder": "forms.loginmgr-login.fields.name.placeholder"
         }
       ],
-      "description": "Adjust Run login now — essentials first, extras under More options."
+      "description": "forms.loginmgr-login.description"
     }
   ]
 }

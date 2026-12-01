@@ -1,0 +1,13 @@
+{
+  "actions.clear-accounts.label": "Clear tous comptes",
+  "forms.loginmgr-accounts.description": "Adjust Accounts — essentials first, extras under Plus d’options.",
+  "forms.loginmgr-accounts.fields.accountsText.help": "One per line: Nom|https://host|user|pass|/login[|k=v&k2=v2]|on (warmup GET always on)",
+  "forms.loginmgr-accounts.fields.accountsText.label": "Comptes",
+  "forms.loginmgr-accounts.title": "Comptes",
+  "forms.loginmgr-login.description": "Adjust Run login now — essentials first, extras under Plus d’options.",
+  "forms.loginmgr-login.fields.name.label": "Compte name",
+  "forms.loginmgr-login.fields.name.placeholder": "account-name",
+  "forms.loginmgr-login.title": "Lancer la connexion maintenant",
+  "pages.accounts.title": "Connexion tracker",
+  "panels.loginmgr-settings.title": "Connexion tracker"
+}
